@@ -1,0 +1,250 @@
+nav {
+  background-color: #00796b;
+  padding: 10px 0; /* vertical spacing only */
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px; /* horizontal padding inside container */
+  display: flex;
+  justify-content: flex-end; /* push menu to the right */
+  align-items: center; /* vertical centering */
+}
+
+/* ========== Navigation Styles ========== */
+
+body.quote-form {
+  padding: 0 !important;
+}
+
+body.quote-form form {
+  margin-top: 40px;
+}
+
+form {
+  margin-top: 40px; /* add spacing *below* the nav */
+}
+nav {
+  width: 100%;
+  background-color: #00796b;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  background-color: #00796b;
+  color: white;
+  padding: 10px 16px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  right: 0;
+  background-color: white;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #e0f7fa, #ffffff);
+  padding: 40px;
+  color: #333;
+}
+
+#startBtn {
+  padding: 15px 30px;
+  font-size: 18px;
+  background: #00796b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#startBtn:hover {
+  background: #004d40;
+}
+
+form {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.form-step {
+  display: none;
+}
+
+.form-step.active {
+  display: block;
+}
+
+h3 {
+  color: #00796b;
+  border-bottom: 2px solid #b2dfdb;
+  padding-bottom: 10px;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-top: 15px;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="date"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.buttons {
+  margin-top: 30px;
+  text-align: right;
+}
+
+button {
+  padding: 12px 24px;
+  margin-left: 10px;
+  background: #00796b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #004d40;
+}
+
+.diagram {
+  margin: 20px 0;
+  padding: 20px;
+  background: #f1f1f1;
+  text-align: center;
+  font-size: 18px;
+  border-radius: 8px;
+}
+
+.hidden {
+  display: none;
+}
+
+#summary {
+  background: #e0f2f1;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+/* ============================
+   Homepage Styles (index.html)
+   ============================ */
+
+body.homepage {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #e0f7fa, #ffffff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+body.homepage header img {
+  width: 300px !important;
+  height: auto;
+  margin-bottom: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+body.homepage h1 {
+  font-size: 2.5rem;
+  color: #00796b;
+}
+
+body.homepage p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 20px auto;
+  color: #444;
+}
+
+body.homepage .cta-button {
+  display: inline-block;
+  background-color: #00796b;
+  color: white;
+  text-decoration: none;
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  margin-top: 30px;
+  transition: background-color 0.3s ease;
+}
+
+body.homepage .cta-button:hover {
+  background-color: #004d40;
+}
+
+body.quote-form header {
+  text-align: center;
+  margin-top: 20px;
+}
+
+body.quote-form header img {
+  width: 300px !important;
+  height: auto;
+  margin-bottom: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
